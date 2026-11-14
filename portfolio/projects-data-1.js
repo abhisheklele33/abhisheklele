@@ -19,7 +19,7 @@ window.PROJECTS = [
   role: "Sensor integration, firmware & signal processing",
   categories: ["Medical Devices", "Wearables"],
   tags: ["PPG", "BCG", "PTT", "MAX30102", "MLX90614", "Arduino Nano 33 BLE Sense", "Cuffless BP", "Signal Processing"],
-  hero: { src: "images/continuear/worn.png", cap: "ContinuE prototype worn on the ear" },
+  hero: { src: "images/continuear/worn.jpeg", cap: "ContinuE prototype worn on the ear" },
   aim: "Make blood pressure something you can measure <span class='hl'>continuously and cufflessly</span> — from the ear — so hypertension can be tracked through daily life and sleep, not just in a clinic.",
   background: [
     "Blood pressure is one of the strongest predictors of cardiovascular events, yet conventional measurement relies on disruptive cuff inflation that makes ambulatory and sleep monitoring impractical.",
@@ -57,8 +57,8 @@ window.PROJECTS = [
     { tex: "\\mathrm{BP} = \\frac{a}{\\mathrm{PTT}^{2}} + b", caption: "Calibrated inverse-square relation linking PTT to blood pressure (a, b from per-user calibration)." }
   ],
   gallery: [
-    { src: "images/continuear/worn.png", span: "g-wide", cap: "ContinuEar prototype worn on the ear" },
-    { src: "images/continuear/annotated.png", span: "g-half", cap: "Hardware layout: Arduino Nano 33 BLE Sense + IMU, MAX30102 (IR + Red), non-contact temperature sensor" },
+    { src: "images/continuear/worn.jpeg", span: "g-wide", cap: "ContinuEar prototype worn on the ear" },
+    { src: "images/continuear/annotated.jpeg", span: "g-half", cap: "Hardware layout: Arduino Nano 33 BLE Sense + IMU, MAX30102 (IR + Red), non-contact temperature sensor" },
     { src: "images/continuear/ppg-waveform.jpg", span: "g-half", cap: "PPG waveform — systolic peak, dicrotic notch, diastolic point" }
   ],
   downloads: [
