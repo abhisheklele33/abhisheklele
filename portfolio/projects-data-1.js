@@ -10,8 +10,8 @@ window.PROJECTS = [
 {
   id: "continuear",
   num: "01",
-  title: "ContinuEar",
-  fullTitle: "ContinuEar — PPG & BCG-Based Continuous Blood Pressure Monitoring Earbud",
+  title: "ContinuE",
+  fullTitle: "ContinuE — PPG & BCG-Based Continuous Blood Pressure Monitoring Earbud",
   tagline: "A cuffless in-ear wearable that estimates blood pressure continuously by fusing optical (PPG) and ballistic (BCG) pulse signals from the ear canal.",
   dates: "2026 · Current",
   status: "In Progress", statusKind: "current",
@@ -19,11 +19,7 @@ window.PROJECTS = [
   role: "Sensor integration, firmware & signal processing",
   categories: ["Medical Devices", "Wearables"],
   tags: ["PPG", "BCG", "PTT", "MAX30102", "MLX90614", "Arduino Nano 33 BLE Sense", "Cuffless BP", "Signal Processing"],
-  hero: { logo: {
-    name: "Continu", accent: "Ear",
-    tag: "Cuffless · Continuous · In-Ear BP",
-    mark: "<svg viewBox='0 0 100 100' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M64 24 a30 30 0 1 1 -3 50' stroke='#2bb6e8' stroke-width='5.5' stroke-linecap='round'/><path d='M61 40 a15 15 0 1 1 -2 26' stroke='#2bb6e8' stroke-width='5' stroke-linecap='round' opacity='0.5'/><path d='M10 56 H33 l5 -17 l8 31 l6 -20 h11' stroke='#34e27a' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/><circle cx='62' cy='57' r='4.5' fill='#ec6a43'/></svg>"
-  } },
+  hero: { src: "images/continuear/worn.png", cap: "ContinuEar prototype worn on the ear" },
   aim: "Make blood pressure something you can measure <span class='hl'>continuously and cufflessly</span> — from the ear — so hypertension can be tracked through daily life and sleep, not just in a clinic.",
   background: [
     "Blood pressure is one of the strongest predictors of cardiovascular events, yet conventional measurement relies on disruptive cuff inflation that makes ambulatory and sleep monitoring impractical.",
@@ -61,10 +57,8 @@ window.PROJECTS = [
     { tex: "\\mathrm{BP} = \\frac{a}{\\mathrm{PTT}^{2}} + b", caption: "Calibrated inverse-square relation linking PTT to blood pressure (a, b from per-user calibration)." }
   ],
   gallery: [
-    { src: "images/continuear/ear.jpg", span: "g-third", cap: "In-ear sensing site" },
-    { src: "images/continuear/max30102.jpg", span: "g-third", cap: "MAX30102 PPG sensor (IR, 880 nm)" },
-    { src: "images/continuear/mlx90614.jpg", span: "g-third", cap: "MLX90614 non-contact tympanic thermometer" },
-    { src: "images/continuear/nano33.jpg", span: "g-half", cap: "Arduino Nano 33 BLE Sense — IMU-derived BCG" },
+    { src: "images/continuear/worn.png", span: "g-wide", cap: "ContinuEar prototype worn on the ear" },
+    { src: "images/continuear/annotated.png", span: "g-half", cap: "Hardware layout: Arduino Nano 33 BLE Sense + IMU, MAX30102 (IR + Red), non-contact temperature sensor" },
     { src: "images/continuear/ppg-waveform.jpg", span: "g-half", cap: "PPG waveform — systolic peak, dicrotic notch, diastolic point" }
   ],
   downloads: [
