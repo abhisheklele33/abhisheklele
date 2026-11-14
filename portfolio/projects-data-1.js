@@ -10,7 +10,7 @@ window.PROJECTS = [
 {
   id: "continuear",
   num: "01",
-  title: "ContinuE",
+  title: "ContinuE Sensing",
   fullTitle: "ContinuE — PPG & BCG-Based Continuous Blood Pressure Monitoring Earbud",
   tagline: "A cuffless in-ear wearable that estimates blood pressure continuously by fusing optical (PPG) and ballistic (BCG) pulse signals from the ear canal.",
   dates: "2026 · Current",
@@ -19,7 +19,7 @@ window.PROJECTS = [
   role: "Sensor integration, firmware & signal processing",
   categories: ["Medical Devices", "Wearables"],
   tags: ["PPG", "BCG", "PTT", "MAX30102", "MLX90614", "Arduino Nano 33 BLE Sense", "Cuffless BP", "Signal Processing"],
-  hero: { src: "images/continuear/worn.png", cap: "ContinuEar prototype worn on the ear" },
+  hero: { src: "images/continuear/worn.png", cap: "ContinuE prototype worn on the ear" },
   aim: "Make blood pressure something you can measure <span class='hl'>continuously and cufflessly</span> — from the ear — so hypertension can be tracked through daily life and sleep, not just in a clinic.",
   background: [
     "Blood pressure is one of the strongest predictors of cardiovascular events, yet conventional measurement relies on disruptive cuff inflation that makes ambulatory and sleep monitoring impractical.",
@@ -62,7 +62,7 @@ window.PROJECTS = [
     { src: "images/continuear/ppg-waveform.jpg", span: "g-half", cap: "PPG waveform — systolic peak, dicrotic notch, diastolic point" }
   ],
   downloads: [
-    { kind: "PDF", name: "ContinuEar — Project Report", desc: "System design, sensing & PTT-based BP estimation", label: "Report", href: "files/ContinuEar_Report.pdf" }
+    { kind: "PDF", name: "ContinuE — Project Report (early stage)", desc: "System design, sensing & PTT-based BP estimation", label: "Report", href: "files/ContinuEar_Report.pdf" }
   ]
 },
 
