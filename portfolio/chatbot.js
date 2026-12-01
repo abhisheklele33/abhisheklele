@@ -1,6 +1,6 @@
 (() => {
   const API = "https://portfolio-chat.alele.workers.dev";
-  const PROJECTS = ["General", "ContinuEar", "Orthon", "AccuSense Cath", "VisionX", "TMS Neuromodulation Cap", "SmoothOperator", "SoleSense", "SpeedShifter"];
+  const PROJECTS = ["General", "ContinuE Sensing", "Orthon", "AccuSense Cath", "VisionX", "TMS Neuromodulation Cap", "SmoothOperator", "SoleSense", "SpeedShifter"];
 
   const css = `
   #cb-btn{position:fixed;bottom:22px;right:22px;height:48px;padding:0 20px;border-radius:24px;background:#111;color:#fff;border:1px solid #333;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:9999;box-shadow:0 6px 20px rgba(0,0,0,.35);font:600 13px 'JetBrains Mono',monospace;letter-spacing:.04em;white-space:nowrap}
