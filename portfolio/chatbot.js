@@ -3,9 +3,10 @@
   const PROJECTS = ["General", "ContinuE Sensing", "Orthon", "AccuSense Cath", "VisionX", "TMS Neuromodulation Cap", "SmoothOperator", "SoleSense", "SpeedShifter"];
 
   const css = `
-  #cb-btn{position:fixed;bottom:22px;right:22px;height:48px;padding:0 20px;border-radius:24px;background:#111;color:#fff;border:1px solid #333;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:9999;box-shadow:0 6px 20px rgba(0,0,0,.35);font:600 13px 'JetBrains Mono',monospace;letter-spacing:.04em;white-space:nowrap}
-  #cb-btn:hover{border-color:#555}
-  #cb-box{display:none;position:fixed;bottom:82px;right:22px;width:360px;max-width:calc(100vw - 32px);height:500px;max-height:calc(100vh - 110px);background:#111;color:#eee;border:1px solid #333;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.45);flex-direction:column;z-index:9999;font:14px/1.5 'Sora',sans-serif;overflow:hidden}
+  #cb-btn{position:fixed;bottom:24px;right:24px;height:60px;padding:0 28px;border-radius:30px;background:var(--green,#3ddc84);color:#0a0a0a;border:0;display:flex;align-items:center;justify-content:center;gap:10px;cursor:pointer;z-index:9999;box-shadow:0 8px 28px rgba(61,220,132,.35);font:700 16px 'JetBrains Mono',monospace;letter-spacing:.06em;white-space:nowrap;animation:cb-pulse 2.4s ease-in-out infinite;transition:transform .15s}
+  #cb-btn:hover{transform:translateY(-2px) scale(1.03);animation:none}
+  @keyframes cb-pulse{0%,100%{box-shadow:0 8px 28px rgba(61,220,132,.35),0 0 0 0 rgba(61,220,132,.45)}50%{box-shadow:0 8px 28px rgba(61,220,132,.35),0 0 0 12px rgba(61,220,132,0)}}
+  #cb-box{display:none;position:fixed;bottom:98px;right:24px;width:360px;max-width:calc(100vw - 32px);height:500px;max-height:calc(100vh - 120px);background:#111;color:#eee;border:1px solid #333;border-radius:12px;box-shadow:0 12px 32px rgba(0,0,0,.45);flex-direction:column;z-index:9999;font:14px/1.5 'Sora',sans-serif;overflow:hidden}
   #cb-head{padding:12px 14px;border-bottom:1px solid #2a2a2a;font:600 12px 'JetBrains Mono',monospace;letter-spacing:.04em;color:#aaa;display:flex;justify-content:space-between}
   #cb-x{cursor:pointer;color:#888}
   #cb-log{flex:1;overflow-y:auto;padding:12px}
@@ -23,7 +24,7 @@
 
   const opts = PROJECTS.map(p => `<option value="${p}">${p}</option>`).join("");
   document.body.insertAdjacentHTML("beforeend", `
-    <div id="cb-btn" title="Ask about my work">ASK ABHISHEK</div>
+    <div id="cb-btn" title="Ask about my work">💬 ASK ABHISHEK</div>
     <div id="cb-box">
       <div id="cb-head"><span>// ASK ABHISHEK</span><span id="cb-x">✕</span></div>
       <div id="cb-log"></div>
@@ -57,7 +58,7 @@
     const q = input.value.trim(); if (!q) return;
     const proj = sel.value;
     input.value = "";
-    add("user", q, proj !== "General" ? proj : null);
+    const qEl = add("user", q, proj !== "General" ? proj : null);
     const content = proj === "General" ? q : `[Question about the ${proj} project] ${q}`;
     history.push({ role: "user", content });
     const t = add("assistant", "...");
@@ -66,6 +67,6 @@
       const { reply } = await r.json();
       t.innerHTML = linkify(reply); history.push({ role: "assistant", content: reply });
     } catch { t.textContent = "Connection error. Email alele@ucsd.edu instead."; history.pop(); }
-    log.scrollTop = log.scrollHeight;
+    log.scrollTop = qEl.offsetTop - log.offsetTop - 8;
   };
 })();
